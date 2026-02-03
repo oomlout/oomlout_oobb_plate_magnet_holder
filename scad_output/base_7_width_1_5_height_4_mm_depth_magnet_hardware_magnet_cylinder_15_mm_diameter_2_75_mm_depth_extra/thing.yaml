@@ -1,0 +1,821 @@
+classification: project
+color: oomlout_oobb_plate_magnet_holder
+description_extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+description_main: base_7_width_1_5_height_4_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+id: project_github_oomlout_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+id_oobb: oobb_part_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+kwargs:
+  extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+  filter: ''
+  height: 1.5
+  magnet_spacing: 22.5
+  magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+  modes:
+  - 3dpr
+  navigation: false
+  number_of_magnets: 4
+  oomp_classification: project
+  oomp_color: oomlout_oobb_plate_magnet_holder
+  oomp_description_extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+  oomp_description_main: base_7_width_1_5_height_4_mm_depth
+  oomp_manufacturer: ''
+  oomp_mode: project
+  oomp_part_number: ''
+  oomp_run: false
+  oomp_size: oomlout
+  oomp_type: github
+  overwrite: true
+  style: ''
+  thickness: 4
+  type: oomlout_oobb_plate_magnet_holder_base
+  width: 7
+manufacturer: ''
+name: base
+part_number: ''
+project_name: C:\gh\oomlout_oobb_plate_magnet_holder
+size: oomlout
+thing:
+  classification: oobb
+  color: ''
+  components:
+  - - depth: 4
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      height: 1.5
+      pos:
+      - 0
+      - 0
+      - 0
+      shape: rounded_rectangle
+      size:
+      - 104
+      - 21.5
+      - 4
+      type: positive
+      width: 7
+  - - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id001
+        - -45.0
+        - -3.75
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id001
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id001
+        r: 3.0
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id002
+        - 45.0
+        - -3.75
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id002
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id002
+        r: 3.0
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id003
+        - -45.0
+        - -3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id003
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id003
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id004
+        - -45.0
+        - 3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id004
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id004
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id005
+        - 45.0
+        - -3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id005
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id005
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id006
+        - 45.0
+        - 3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id006
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id006
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id007
+        - -45.0
+        - -3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id007
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id007
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id008
+        - -45.0
+        - 3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id008
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id008
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id009
+        - 45.0
+        - -3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id009
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id009
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id010
+        - 45.0
+        - 3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id010
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id010
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id011
+        - -45.0
+        - -3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id011
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id011
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id012
+        - -45.0
+        - 3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id012
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id012
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id013
+        - 45.0
+        - -3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id013
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id013
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4
+        h: 4
+        inclusion: laser
+        m: ''
+        pos: &id014
+        - 45.0
+        - 3.75
+        - 0
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 3dpr
+        m: ''
+        pos: *id014
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4
+        h: 4
+        inclusion: 'true'
+        m: ''
+        pos: *id014
+        r: 1.5
+        shape: cylinder
+        type: negative
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id015
+      - -33.75
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id015
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id015
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id016
+      - -11.25
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id016
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id016
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id017
+      - 11.25
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id017
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id017
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id018
+      - 33.75
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id018
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id018
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  components_objects:
+  - depth: 4
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    filter: ''
+    height: 1.5
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: false
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_plate
+    style: ''
+    thickness: 4
+    type: positive
+    width: 7
+  - both_holes: true
+    depth: 4
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    filter: ''
+    height: 1.5
+    holes:
+    - top
+    - bottom
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: false
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_holes
+    style: ''
+    thickness: 4
+    type: p
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: false
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -33.75
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: none
+    shape: oobb_cylinder
+    style: ''
+    thickness: 4
+    type: n
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: false
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -11.25
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: none
+    shape: oobb_cylinder
+    style: ''
+    thickness: 4
+    type: n
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: false
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 11.25
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: none
+    shape: oobb_cylinder
+    style: ''
+    thickness: 4
+    type: n
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: false
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: false
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 33.75
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: none
+    shape: oobb_cylinder
+    style: ''
+    thickness: 4
+    type: n
+    width: 7
+  components_string:
+  - oobb_plate_shape_positive_type_4_depth_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+  - oobb_holes_shape_p_type_4_depth_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra_true_both_holes_'top'_'bottom'_holes
+  - oobb_cylinder_shape_n_type_2.75_depth_-33.75_0_1.375_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra_7.5_radius
+  - oobb_cylinder_shape_n_type_2.75_depth_-11.25_0_1.375_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra_7.5_radius
+  - oobb_cylinder_shape_n_type_2.75_depth_11.25_0_1.375_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra_7.5_radius
+  - oobb_cylinder_shape_n_type_2.75_depth_33.75_0_1.375_pos_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra_7.5_radius
+  description: oomlout oobb plate magnet holder base 7x1.5x4
+  description_extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+  description_main: 7_width_1_5_height_4_mm_depth
+  extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+  folder: C:\gh\oomlout_oobb_version_4_generated_parts\parts\oobb_part_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+  height: 1.5
+  height_mm: 21.5
+  id: oobb_part_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra
+  link_main: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/navigation_oomp/oobb/part/oomlout_oobb_plate_magnet_holder_base/7_width_1_5_height_4_mm_depth/magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_extra/part
+  link_redirect: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/parts/oobb_oomlout_oobb_plate_magnet_holder_base_07_1d5_04_ex_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+  manufacturer: ''
+  name: Oobb Part Oomlout Oobb Plate Magnet Holder Base 7 Width 1 5 Height 4 mm Depth
+    Magnet Hardware Magnet Cylinder 15 mm Diameter 2 75 mm Depth Extra
+  name_short: Oomlout Oobb Plate Magnet Holder Base
+  part_number: ''
+  short_name: ''
+  size: oomlout_oobb_plate_magnet_holder_base
+  thickness: 4
+  thickness_mm: 4
+  type: part
+  width: 7
+  width_mm: 104
+type: github

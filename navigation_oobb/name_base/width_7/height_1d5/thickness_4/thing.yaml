@@ -1,0 +1,1215 @@
+classification: project
+color: oomlout_oobb_plate_magnet_holder
+description_extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+description_main: base_7_width_1_5_height_4_mm_depth
+full_rotations:
+- 0
+- 0
+- 0
+full_shift:
+- 0
+- 0
+- 0
+id: project_github_oomlout_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+id_oobb: oobb_part_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+kwargs:
+  extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+  filter: ''
+  height: 1.5
+  magnet_spacing: 22.5
+  magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+  modes:
+  - 3dpr
+  navigation: true
+  number_of_magnets: 4
+  oomp_classification: project
+  oomp_color: oomlout_oobb_plate_magnet_holder
+  oomp_description_extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+  oomp_description_main: base_7_width_1_5_height_4_mm_depth
+  oomp_manufacturer: ''
+  oomp_mode: project
+  oomp_part_number: ''
+  oomp_run: true
+  oomp_size: oomlout
+  oomp_type: github
+  overwrite: true
+  style: nut
+  thickness: 4
+  typ: all
+  type: oomlout_oobb_plate_magnet_holder_base
+  width: 7
+manufacturer: ''
+name: base
+part_number: ''
+project_name: C:\gh\oomlout_oobb_plate_magnet_holder
+size: oomlout
+thing:
+  classification: oobb
+  color: ''
+  components:
+  - - depth: 4
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      height: 1.5
+      pos:
+      - 0
+      - 0
+      - 0
+      shape: rounded_rectangle
+      size:
+      - 104
+      - 21.5
+      - 4
+      type: positive
+      width: 7
+  - - objects:
+      - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+        height: 2.5
+        inclusion: laser
+        m: '#'
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 3.1734999999999998
+        shape: polyg
+        sides: 6
+        type: positive
+        width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - -0.3
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - -0.6
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - 2.5
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - 2.8
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: laser
+          m: '#'
+          pos: &id001
+          - 0
+          - 0
+          - -100.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 3dpr
+          m: '#'
+          pos: *id001
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 'true'
+          m: '#'
+          pos: *id001
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+      - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+        height: 2.5
+        inclusion: 3dpr
+        m: '#'
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 3.4619999999999997
+        shape: polyg
+        sides: 6
+        type: positive
+        width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - -0.3
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - -0.6
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - 2.5
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - 2.8
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: laser
+          m: '#'
+          pos: &id002
+          - 0
+          - 0
+          - -100.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 3dpr
+          m: '#'
+          pos: *id002
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 'true'
+          m: '#'
+          pos: *id002
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+      - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+        height: 2.5
+        inclusion: 'true'
+        m: '#'
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 3.1734999999999998
+        shape: polyg
+        sides: 6
+        type: positive
+        width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - -0.3
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - -0.6
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - 2.5
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - 2.8
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: laser
+          m: '#'
+          pos: &id003
+          - 0
+          - 0
+          - -100.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 3dpr
+          m: '#'
+          pos: *id003
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 'true'
+          m: '#'
+          pos: *id003
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+      pos:
+      - 45.0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - objects:
+      - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+        height: 2.5
+        inclusion: laser
+        m: '#'
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 3.1734999999999998
+        shape: polyg
+        sides: 6
+        type: positive
+        width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - -0.3
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - -0.6
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - 2.5
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - 2.8
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: laser
+          m: '#'
+          pos: &id004
+          - 0
+          - 0
+          - -100.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 3dpr
+          m: '#'
+          pos: *id004
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 'true'
+          m: '#'
+          pos: *id004
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+      - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+        height: 2.5
+        inclusion: 3dpr
+        m: '#'
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 3.4619999999999997
+        shape: polyg
+        sides: 6
+        type: positive
+        width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - -0.3
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - -0.6
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - 2.5
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - 2.8
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: laser
+          m: '#'
+          pos: &id005
+          - 0
+          - 0
+          - -100.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 3dpr
+          m: '#'
+          pos: *id005
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 'true'
+          m: '#'
+          pos: *id005
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+      - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+        height: 2.5
+        inclusion: 'true'
+        m: '#'
+        pos:
+        - 0
+        - 0
+        - 0
+        r: 3.1734999999999998
+        shape: polyg
+        sides: 6
+        type: positive
+        width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - -0.3
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - -0.6
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -3.25
+                  - 2.5
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 6.5
+                  - 0.3
+                  type: positive
+                  width: 7
+          - - - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+                  height: 1.5
+                  inclusion: 3dpr
+                  m: '#'
+                  pos:
+                  - -1.75
+                  - -1.75
+                  - 2.8
+                  rotX: 0
+                  rotY: 0
+                  rotZ: 0
+                  shape: cube
+                  size:
+                  - 3.5
+                  - 3.5
+                  - 0.3
+                  type: positive
+                  width: 7
+      - - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: laser
+          m: '#'
+          pos: &id006
+          - 0
+          - 0
+          - -100.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 3dpr
+          m: '#'
+          pos: *id006
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 7
+        - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+          h: 200
+          height: 1.5
+          inclusion: 'true'
+          m: '#'
+          pos: *id006
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 7
+      pos:
+      - -45.0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: n
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id007
+      - -33.75
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id007
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id007
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id008
+      - -11.25
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id008
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id008
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id009
+      - 11.25
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id009
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id009
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  - - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: laser
+      m: '#'
+      pos: &id010
+      - 33.75
+      - 0
+      - 0.0
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 3dpr
+      m: '#'
+      pos: *id010
+      r: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+    - depth: 2.75
+      extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+      h: 2.75
+      height: 1.5
+      inclusion: 'true'
+      m: '#'
+      pos: *id010
+      r: 7.5
+      radius: 7.5
+      shape: cylinder
+      type: negative
+      width: 7
+  components_objects:
+  - depth: 4
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+    filter: ''
+    height: 1.5
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: true
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: true
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 0
+    save_type: all
+    shape: oobb_plate
+    style: nut
+    thickness: 4
+    typ: all
+    type: positive
+    width: 7
+  - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+    filter: ''
+    height: 1.5
+    hole: true
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: true
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: true
+    oomp_size: oomlout
+    oomp_type: github
+    overhang: true
+    overwrite: true
+    pos:
+    - 45.0
+    - 0
+    - 0
+    radius_name: m3
+    save_type: all
+    shape: oobb_nut
+    style: nut
+    thickness: 4
+    typ: all
+    type: n
+    width: 7
+  - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+    filter: ''
+    height: 1.5
+    hole: true
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: true
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: true
+    oomp_size: oomlout
+    oomp_type: github
+    overhang: true
+    overwrite: true
+    pos:
+    - -45.0
+    - 0
+    - 0
+    radius_name: m3
+    save_type: all
+    shape: oobb_nut
+    style: nut
+    thickness: 4
+    typ: all
+    type: n
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: true
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: true
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -33.75
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: all
+    shape: oobb_cylinder
+    style: nut
+    thickness: 4
+    typ: all
+    type: n
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: true
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: true
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - -11.25
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: all
+    shape: oobb_cylinder
+    style: nut
+    thickness: 4
+    typ: all
+    type: n
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: true
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: true
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 11.25
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: all
+    shape: oobb_cylinder
+    style: nut
+    thickness: 4
+    typ: all
+    type: n
+    width: 7
+  - depth: 2.75
+    extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+    filter: ''
+    height: 1.5
+    m: '#'
+    magnet_spacing: 22.5
+    magnet_type: hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth
+    modes:
+    - 3dpr
+    navigation: true
+    number_of_magnets: 4
+    oomp_classification: project
+    oomp_color: oomlout_oobb_plate_magnet_holder
+    oomp_description_extra: ''
+    oomp_description_main: ''
+    oomp_manufacturer: ''
+    oomp_mode: project
+    oomp_part_number: ''
+    oomp_run: true
+    oomp_size: oomlout
+    oomp_type: github
+    overwrite: true
+    pos:
+    - 33.75
+    - 0
+    - 1.375
+    radius: 7.5
+    save_type: all
+    shape: oobb_cylinder
+    style: nut
+    thickness: 4
+    typ: all
+    type: n
+    width: 7
+  components_string:
+  - oobb_plate_shape_positive_type_4_depth_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+  - oobb_nut_shape_n_type_m3_radius_name_45.0_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_true_overhang_true_hole
+  - oobb_nut_shape_n_type_m3_radius_name_-45.0_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_true_overhang_true_hole
+  - oobb_cylinder_shape_n_type_2.75_depth_-33.75_0_1.375_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_7.5_radius
+  - oobb_cylinder_shape_n_type_2.75_depth_-11.25_0_1.375_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_7.5_radius
+  - oobb_cylinder_shape_n_type_2.75_depth_11.25_0_1.375_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_7.5_radius
+  - oobb_cylinder_shape_n_type_2.75_depth_33.75_0_1.375_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_7.5_radius
+  description: oomlout oobb plate magnet holder base 7x1.5x4
+  description_extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+  description_main: 7_width_1_5_height_4_mm_depth
+  extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+  folder: C:\gh\oomlout_oobb_version_4_generated_parts\parts\oobb_part_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+  height: 1.5
+  height_mm: 21.5
+  id: oobb_part_oomlout_oobb_plate_magnet_holder_base_7_width_1_5_height_4_mm_depth_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
+  link_main: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/navigation_oomp/oobb/part/oomlout_oobb_plate_magnet_holder_base/7_width_1_5_height_4_mm_depth/magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra/part
+  link_redirect: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/parts/oobb_oomlout_oobb_plate_magnet_holder_base_07_1d5_04_ex_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
+  manufacturer: ''
+  name: Oobb Part Oomlout Oobb Plate Magnet Holder Base 7 Width 1 5 Height 4 mm Depth
+    Magnet Hardware Magnet Cylinder 15 mm Diameter 2 75 mm Depth Nut Style Extra
+  name_short: Oomlout Oobb Plate Magnet Holder Base
+  part_number: ''
+  short_name: ''
+  size: oomlout_oobb_plate_magnet_holder_base
+  thickness: 4
+  thickness_mm: 4
+  type: part
+  width: 7
+  width_mm: 104
+type: github
