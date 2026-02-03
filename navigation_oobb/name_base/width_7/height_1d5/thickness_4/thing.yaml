@@ -69,7 +69,7 @@ thing:
         pos:
         - 0
         - 0
-        - 0
+        - -2.5
         r: 3.1734999999999998
         shape: polyg
         sides: 6
@@ -82,7 +82,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - -0.3
+                  - -2.8
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -100,7 +100,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - -0.6
+                  - -3.0999999999999996
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -118,7 +118,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - 2.5
+                  - 0.0
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -136,7 +136,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - 2.8
+                  - 0.3
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -187,7 +187,7 @@ thing:
         pos:
         - 0
         - 0
-        - 0
+        - -2.5
         r: 3.4619999999999997
         shape: polyg
         sides: 6
@@ -200,7 +200,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - -0.3
+                  - -2.8
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -218,7 +218,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - -0.6
+                  - -3.0999999999999996
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -236,7 +236,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - 2.5
+                  - 0.0
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -254,7 +254,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - 2.8
+                  - 0.3
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -305,7 +305,7 @@ thing:
         pos:
         - 0
         - 0
-        - 0
+        - -2.5
         r: 3.1734999999999998
         shape: polyg
         sides: 6
@@ -318,7 +318,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - -0.3
+                  - -2.8
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -336,7 +336,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - -0.6
+                  - -3.0999999999999996
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -354,7 +354,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - 2.5
+                  - 0.0
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -372,7 +372,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - 2.8
+                  - 0.3
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -419,7 +419,7 @@ thing:
       pos:
       - 45.0
       - 0
-      - 0
+      - 4
       rot:
       - 0
       - 0
@@ -434,7 +434,7 @@ thing:
         pos:
         - 0
         - 0
-        - 0
+        - -2.5
         r: 3.1734999999999998
         shape: polyg
         sides: 6
@@ -447,7 +447,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - -0.3
+                  - -2.8
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -465,7 +465,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - -0.6
+                  - -3.0999999999999996
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -483,7 +483,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - 2.5
+                  - 0.0
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -501,7 +501,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - 2.8
+                  - 0.3
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -552,7 +552,7 @@ thing:
         pos:
         - 0
         - 0
-        - 0
+        - -2.5
         r: 3.4619999999999997
         shape: polyg
         sides: 6
@@ -565,7 +565,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - -0.3
+                  - -2.8
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -583,7 +583,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - -0.6
+                  - -3.0999999999999996
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -601,7 +601,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - 2.5
+                  - 0.0
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -619,7 +619,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - 2.8
+                  - 0.3
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -670,7 +670,7 @@ thing:
         pos:
         - 0
         - 0
-        - 0
+        - -2.5
         r: 3.1734999999999998
         shape: polyg
         sides: 6
@@ -683,7 +683,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - -0.3
+                  - -2.8
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -701,7 +701,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - -0.6
+                  - -3.0999999999999996
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -719,7 +719,7 @@ thing:
                   pos:
                   - -1.75
                   - -3.25
-                  - 2.5
+                  - 0.0
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -737,7 +737,7 @@ thing:
                   pos:
                   - -1.75
                   - -1.75
-                  - 2.8
+                  - 0.3
                   rotX: 0
                   rotY: 0
                   rotZ: 0
@@ -784,7 +784,7 @@ thing:
       pos:
       - -45.0
       - 0
-      - 0
+      - 4
       rot:
       - 0
       - 0
@@ -1002,7 +1002,7 @@ thing:
     pos:
     - 45.0
     - 0
-    - 0
+    - 4
     radius_name: m3
     save_type: all
     shape: oobb_nut
@@ -1011,6 +1011,7 @@ thing:
     typ: all
     type: n
     width: 7
+    zz: top
   - extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
     filter: ''
     height: 1.5
@@ -1037,7 +1038,7 @@ thing:
     pos:
     - -45.0
     - 0
-    - 0
+    - 4
     radius_name: m3
     save_type: all
     shape: oobb_nut
@@ -1046,6 +1047,7 @@ thing:
     typ: all
     type: n
     width: 7
+    zz: top
   - depth: 2.75
     extra: magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style
     filter: ''
@@ -1184,8 +1186,8 @@ thing:
     width: 7
   components_string:
   - oobb_plate_shape_positive_type_4_depth_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra
-  - oobb_nut_shape_n_type_m3_radius_name_45.0_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_true_overhang_true_hole
-  - oobb_nut_shape_n_type_m3_radius_name_-45.0_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_true_overhang_true_hole
+  - oobb_nut_shape_n_type_m3_radius_name_45.0_0_4_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_true_overhang_true_hole_top_zz
+  - oobb_nut_shape_n_type_m3_radius_name_-45.0_0_4_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_true_overhang_true_hole_top_zz
   - oobb_cylinder_shape_n_type_2.75_depth_-33.75_0_1.375_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_7.5_radius
   - oobb_cylinder_shape_n_type_2.75_depth_-11.25_0_1.375_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_7.5_radius
   - oobb_cylinder_shape_n_type_2.75_depth_11.25_0_1.375_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7_width_1.5_height_4_thickness_project_oomp_classification_github_oomp_type_oomlout_oomp_size_oomlout_oobb_plate_magnet_holder_oomp_color_nut_style_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_magnet_type_22.5_magnet_spacing_4_number_of_magnets_magnet_hardware_magnet_cylinder_15_mm_diameter_2_75_mm_depth_nut_style_extra_7.5_radius

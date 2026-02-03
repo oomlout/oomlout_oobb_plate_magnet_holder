@@ -252,12 +252,13 @@ def get_base(thing, **kwargs):
             p3["overhang"] = True
             p3["radius_name"] = "m3"
             p3["hole"] = True
-            #p3["depth"] = depth
-            #p3["m"] = "#"
+            
+            p3["zz"] = "top"
+            p3["m"] = "#"
             poss = []
             if True:
                 pos1 = copy.deepcopy(pos)
-                #pos1[2] += depth
+                pos1[2] += depth
                 
                 shift_x = (width-1)/2 * 15
                 pos11 = copy.deepcopy(pos1)
